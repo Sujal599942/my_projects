@@ -1,0 +1,14 @@
+Week 1 - Pointers + Dynamic Memory + Vector
+
+What I learned:
+- pointers store addresses not values
+- heap memory must be manually deleted
+- resize doubles capacity and copies old data
+
+Bugs I faced:
+- forgot to update capacity in resize()
+- extra brace was closing class early
+- bounds check was <= instead of 
+
+What was confusing:
+- write anything that took time to click
